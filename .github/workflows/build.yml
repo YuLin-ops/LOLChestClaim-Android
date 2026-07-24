@@ -31,9 +31,15 @@ jobs:
       - name: Accept Android licenses
         run: yes | sdkmanager --licenses
 
+      - name: Download Gradle
+        run: |
+          wget -q https://services.gradle.org/distributions/gradle-8.5-bin.zip -O /tmp/gradle.zip
+          unzip -q /tmp/gradle.zip -d /tmp/gradle
+
       - name: Build Release APK
         run: |
-          ./gradlew assembleRelease --no-daemon
+          chmod +x gradlew
+          /tmp/gradle/gradle-8.5/bin/gradle assembleRelease --no-daemon
         env:
           ANDROID_HOME: ${{ env.ANDROID_HOME }}
 
