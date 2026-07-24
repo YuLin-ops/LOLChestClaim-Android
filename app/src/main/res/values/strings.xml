@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">LOL每日宝箱领取</string>
+    <string name="login_button">QQ登录</string>
+    <string name="claim_button">开始领取</string>
+    <string name="logout_button">退出登录</string>
+    <string name="login_success">登录成功</string>
+    <string name="login_failed">登录失败</string>
+    <string name="claiming">领取中...</string>
+    <string name="total_essence">总计精粹</string>
+    <string name="success_count">成功</string>
+    <string name="limit_count">限购</string>
+    <string name="error_count">失败</string>
+</resources>
