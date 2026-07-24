@@ -33,13 +33,13 @@ jobs:
 
       - name: Download Gradle
         run: |
-          wget -q https://services.gradle.org/distributions/gradle-8.5-bin.zip -O /tmp/gradle.zip
+          wget -q https://services.gradle.org/distributions/gradle-8.7-bin.zip -O /tmp/gradle.zip
           unzip -q /tmp/gradle.zip -d /tmp/gradle
 
       - name: Build Release APK
         run: |
           chmod +x gradlew
-          /tmp/gradle/gradle-8.5/bin/gradle assembleRelease --no-daemon
+          /tmp/gradle/gradle-8.7/bin/gradle assembleRelease --no-daemon
         env:
           ANDROID_HOME: ${{ env.ANDROID_HOME }}
 
