@@ -75,7 +75,7 @@ jobs:
       - name: Align APK
         run: |
           ZAPK_PATH="${{ env.UNSIGNED_APK }}.zipaligned"
-          zipalign -v 4 ${{ env.UNSIGNED_APK }} $ZAPK_PATH
+          $ANDROID_HOME/build-tools/34.0.0/zipalign -v 4 ${{ env.UNSIGNED_APK }} $ZAPK_PATH
           mv $ZAPK_PATH ${{ env.UNSIGNED_APK }}
           echo "APK_PATH=${{ env.UNSIGNED_APK }}" >> $GITHUB_ENV
 
